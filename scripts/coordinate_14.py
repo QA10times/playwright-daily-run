@@ -12,7 +12,7 @@ def run(playwright: Playwright) -> None:
     page.goto("https://gtm.whr.ai/internal/search/events")
     page.get_by_role("button", name="Skip").click()
     page.mouse.move(0, 500)
-    page.get_by_role("link", name="Bookmark").click()
+    page.goto("https://gtm.whr.ai/internal/coordinate")
     time.sleep(3)
     page.get_by_role("tab", name="Bookmarked Events").click()
     time.sleep(2)
