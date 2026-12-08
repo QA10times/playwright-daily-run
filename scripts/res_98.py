@@ -24,7 +24,7 @@ def run(playwright: Playwright) -> None:
     page.get_by_label("Go to next page").click()
     page.get_by_role("combobox").filter(has_text="Monthly").click()
     page.get_by_role("option", name="Yearly").click()
-    page.get_by_role("combobox").filter(has_text="Yearly").click()
+    page.get_by_role("combobox").filter(has_text="Yearly").first.click()
     page.get_by_role("option", name="Weekly").click()
     # ---------------------
     context.close()
